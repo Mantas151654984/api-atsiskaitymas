@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orų prognozė</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Orų prognozė</h1>
+
+    <div class="form">
+        <input type="text" id="cityInput" placeholder="Įveskite miesto pavadinimą">
+        <button id="addButton">Pridėti miestą</button>
+    </div>
+
+    <div class="filter">
+        <label>Pasirinkite prognozės datą:</label>
+        <select id="daySelect">
+            <option value="today">Šiandiena</option>
+            <option value="tomorrow">Rytoj</option>
+        </select>
+    </div>
+
+    <h2>Pagrindiniai miestai</h2>
+    <div id="mainCities" class="cities"></div>
+
+    <h2>Pridėti miestai</h2>
+    <div id="addedCities" class="cities"></div>
+
+    <p class="source">Duomenų šaltinis: Lietuvos hidrometeorologijos tarnyba</p>
+
+    <script src="index.js"></script>
+</body>
+</html>
